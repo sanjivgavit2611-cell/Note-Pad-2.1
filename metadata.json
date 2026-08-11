@@ -1,0 +1,6 @@
+{
+  "name": "Glass Notepad",
+  "description": "Fully offline notepad app with frosted glass UI, rich notes, and interactive glass quick widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

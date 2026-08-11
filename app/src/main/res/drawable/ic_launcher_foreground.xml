@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Semi-transparent glass notepad sheet -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:strokeColor="#80FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M32,24 h36 a8,8 0 0,1 8,8 v44 a8,8 0 0,1 -8,8 h-36 a8,8 0 0,1 -8,-8 v-44 a8,8 0 0,1 8,-8 z" />
+    <!-- Glowing glass notch header -->
+    <path
+        android:fillColor="#6638BDF8"
+        android:pathData="M32,24 h36 a8,8 0 0,1 8,8 v8 h-52 v-8 a8,8 0 0,1 8,-8 z" />
+    <!-- Note lines -->
+    <path
+        android:strokeColor="#CCF8FAFC"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M32,44 h24 M32,52 h32 M32,60 h20" />
+    <!-- Stylus / Pen accent -->
+    <path
+        android:fillColor="#FF818CF8"
+        android:pathData="M64,56 l12,-12 l4,4 l-12,12 z" />
+</vector>
